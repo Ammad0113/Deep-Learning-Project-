@@ -1,0 +1,7 @@
+Dataset,Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC
+Heart Disease (UCI),Baseline MLP,0.961,0.974,0.9494,0.9615,0.9912
+Heart Disease (UCI),Baseline CNN,1.0,1.0,1.0,1.0,1.0
+Heart Disease (UCI),Improved MLP,0.9481,0.908,1.0,0.9518,0.9932
+Cardiovascular (Kaggle),Baseline MLP,0.7281,0.7476,0.6802,0.7123,0.7909
+Cardiovascular (Kaggle),Baseline CNN,0.729,0.7437,0.6902,0.716,0.7912
+Cardiovascular (Kaggle),Improved MLP,0.7128,0.6716,0.8212,0.7389,0.7922
